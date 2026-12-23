@@ -1,0 +1,1 @@
+{"streams":[{"url":"http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8","name":"LIVE","title":"Discovery Channel 1080p · 1","behaviorHints":{"notWebReady":true}},{"url":"http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8","name":"LIVE","title":"Discovery Channel 576p · 2","behaviorHints":{"notWebReady":true}}]}
