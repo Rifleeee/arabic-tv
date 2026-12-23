@@ -1,1 +1,1 @@
-{"streams":[{"url":"https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8","name":"LIVE","title":"Belarus-24 1080p · 1","behaviorHints":{"notWebReady":true}},{"url":"http://ott-7.sevstar.net/belarus24/index.m3u8","name":"LIVE","title":"Belarus-24 576p · 2","behaviorHints":{"notWebReady":true}}]}
+{"streams":[{"url":"http://ott-7.sevstar.net/belarus24/index.m3u8","name":"LIVE","title":"Belarus-24 576p","behaviorHints":{"notWebReady":true}}]}
