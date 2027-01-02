@@ -1,1 +1,1 @@
-{"streams":[{"url":"https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd","name":"LIVE","title":"S4C 1080p","behaviorHints":{"notWebReady":true}}]}
+{"streams":[{"url":"https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd","name":"LIVE","title":"S4C 1080p · 1","behaviorHints":{"notWebReady":true}},{"url":"http://85.237.89.70:9590/uk-s/S4C/index.m3u8","name":"LIVE","title":"S4C 1080p · 2","behaviorHints":{"notWebReady":true}}]}
